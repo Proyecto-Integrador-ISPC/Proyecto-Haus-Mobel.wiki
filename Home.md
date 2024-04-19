@@ -9,10 +9,13 @@
 
 ## Desarrolladores
 
-1. Mateo García
-2. Victoria Ayala
-3. Matías Camayo
-4. Lautaro Battiato
+1. Agustín Ammazzagatti
+2. Karen Soledad Maldonado Malanczuk
+3. Milena Nicole Gimenez
+4. Milton Jose Luis Moreno
 5. Facundo Arias
-6. Agustín Ammazzagatti
-7. Mateo Beltramone
+6. Mateo Beltramone
+7. Victoria Ayala 
+8. Albano Ezequiel Caminos Picco
+9. Luciano Nicolas De La Fuente Lopez
+10. Matias Camayo
