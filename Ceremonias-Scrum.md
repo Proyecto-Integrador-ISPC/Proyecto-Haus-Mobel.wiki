@@ -15,8 +15,7 @@
 - Participantes: Todos
 - Objetivo: Reflexionar sobre el sprint pasado y definir acciones de mejora para la siguiente iteración.
 - Desarrollo: Orden de prioridad de las historias de usuario, Revisión del Documento IEEE830, Orientación en Github para la finalización de las tareas.
-Plan de Mejora para la Siguiente Iteración:
-- Establecer dia y horario fijo para las ceremonias para una mejor organización, dado que va a ser necesarias para todo el semestre
+- Plan de Mejora para la Siguiente Iteración: Establecer dia y horario fijo para las ceremonias para una mejor organización, dado que va a ser necesarias para todo el semestre
 
 4. Reunión de Revisión de Sprint (Sprint Review)
 - Fecha: 11/05/2024
