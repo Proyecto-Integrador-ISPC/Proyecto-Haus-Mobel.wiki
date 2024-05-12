@@ -1,15 +1,14 @@
 1. Reunión de Planificación (Scrum Planning)
-Detalles:
-Fecha: 22/04/2024
-Participantes: Todos
-Objetivo: Presentación del grupo y designación de tareas 
-Desarrollo: Distribución de las tareas, planteo de los horarios disponibles de cada participante y en que parte del proyecto se siente mas cómodo.
+- Fecha: 22/04/2024
+- Participantes: Todos
+- Objetivo: Presentación del grupo y designación de tareas 
+- Desarrollo: Distribución de las tareas, planteo de los horarios disponibles de cada participante y en que parte del proyecto se siente mas cómodo.
 
 2. Reunión de Revisión de Sprint (Sprint Review)
-Fecha: 25/04/2024
-Participantes: Todos
-Objetivo: Controlar los avances de las tareas designadas
-Desarrollo: Se corroboro que todos acepten la invitación al repositorio, Debate de las historias de usuarios a presentar, crear proyecto kanban y milestone
+- Fecha: 25/04/2024
+- Participantes: Todos
+- Objetivo: Controlar los avances de las tareas designadas
+- Desarrollo: Se corroboro que todos acepten la invitación al repositorio, Debate de las historias de usuarios a presentar, crear proyecto kanban y milestone
 
 3. Retrospectiva de Sprint
 Detalles:
