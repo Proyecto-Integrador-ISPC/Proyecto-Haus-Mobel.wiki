@@ -11,16 +11,15 @@
 - Desarrollo: Se corroboro que todos acepten la invitación al repositorio, Debate de las historias de usuarios a presentar, crear proyecto kanban y milestone
 
 3. Retrospectiva de Sprint
-Detalles:
-Fecha: 26/04/2024
-Participantes: Todos
-Objetivo: Reflexionar sobre el sprint pasado y definir acciones de mejora para la siguiente iteración.
-Desarrollo: Orden de prioridad de las historias de usuario, Revisión del Documento IEEE830, Orientación en Github para la finalización de las tareas.
+- Fecha: 26/04/2024
+- Participantes: Todos
+- Objetivo: Reflexionar sobre el sprint pasado y definir acciones de mejora para la siguiente iteración.
+- Desarrollo: Orden de prioridad de las historias de usuario, Revisión del Documento IEEE830, Orientación en Github para la finalización de las tareas.
 Plan de Mejora para la Siguiente Iteración:
-•	Establecer dia y horario fijo para las ceremonias para una mejor organización, dado que va a ser necesarias para todo el semestre
+- Establecer dia y horario fijo para las ceremonias para una mejor organización, dado que va a ser necesarias para todo el semestre
 
 4. Reunión de Revisión de Sprint (Sprint Review)
-Fecha: 11/05/2024
-Participantes: Todos
-Objetivo: Controlar los avances de las tareas designadas
-Desarrollo: En la reunión de Sprint Review, se llevó a cabo una revisión exhaustiva de las tareas asignadas durante el sprint, con el objetivo de evaluar el progreso del equipo y el cumplimiento de los objetivos establecidos. Se discutieron y resolvieron las dudas surgidas durante el desarrollo, así como los problemas encontrados, con el fin de mejorar la eficiencia y efectividad del trabajo realizado. Esta sesión proporcionó una oportunidad clave para la retroalimentación y la mejora continua del proceso de desarrollo del proyecto.
+- Fecha: 11/05/2024
+- Participantes: Todos
+- Objetivo: Controlar los avances de las tareas designadas
+- Desarrollo: En la reunión de Sprint Review, se llevó a cabo una revisión exhaustiva de las tareas asignadas durante el sprint, con el objetivo de evaluar el progreso del equipo y el cumplimiento de los objetivos establecidos. Se discutieron y resolvieron las dudas surgidas durante el desarrollo, así como los problemas encontrados, con el fin de mejorar la eficiencia y efectividad del trabajo realizado. Esta sesión proporcionó una oportunidad clave para la retroalimentación y la mejora continua del proceso de desarrollo del proyecto.
