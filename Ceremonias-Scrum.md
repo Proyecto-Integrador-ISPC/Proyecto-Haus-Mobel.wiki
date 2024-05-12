@@ -8,16 +8,22 @@
 - Fecha: 25/04/2024
 - Participantes: Todos
 - Objetivo: Controlar los avances de las tareas designadas
-- Desarrollo: Se corroboro que todos acepten la invitación al repositorio, Debate de las historias de usuarios a presentar, crear proyecto kanban y milestone
+- Desarrollo: Se corroboro que todos acepten la invitación al repositorio, Debate de las historias de usuarios a presentar, crear proyecto kanban y milestone.
 
 3. Retrospectiva de Sprint
 - Fecha: 26/04/2024
 - Participantes: Todos
 - Objetivo: Reflexionar sobre el sprint pasado y definir acciones de mejora para la siguiente iteración.
 - Desarrollo: Orden de prioridad de las historias de usuario, Revisión del Documento IEEE830, Orientación en Github para la finalización de las tareas.
-- Plan de Mejora para la Siguiente Iteración: Establecer dia y horario fijo para las ceremonias para una mejor organización, dado que va a ser necesarias para todo el semestre
+- Plan de Mejora para la Siguiente Iteración: Establecer dia y horario fijo para las ceremonias para una mejor organización, dado que va a ser necesarias para todo el semestre.
 
-4. Reunión de Revisión de Sprint (Sprint Review)
+4. Reunión de Planificación del Sprint (Sprint Planning Meeting)
+- Fecha: 02/05/2024
+- Participantes: Todos
+- Objetivo: Designación de tareas 
+- Desarrollo: En esta reunión, el equipo Scrum colabora para definir las tareas que se trabajarán durante el Sprint 1 y establecer el objetivo del Sprint. Durante esta sesión, se seleccionan las historias de usuario del Product Backlog para el Sprint y se desglosan en tareas más pequeñas que el equipo puede completar dentro del período del Sprint.
+
+5. Reunión de Revisión de Sprint (Sprint Review)
 - Fecha: 11/05/2024
 - Participantes: Todos
 - Objetivo: Controlar los avances de las tareas designadas
