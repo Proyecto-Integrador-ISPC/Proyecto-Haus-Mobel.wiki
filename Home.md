@@ -22,5 +22,5 @@
 
 
 **Superusuario Django**
-**User: ispc**
-**Clave: Proyecto2024**
+- User: ispc
+- Clave: Proyecto2024
