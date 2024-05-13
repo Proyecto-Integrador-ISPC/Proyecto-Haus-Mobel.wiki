@@ -19,3 +19,8 @@
 8. Albano Ezequiel Caminos Picco
 9. Luciano Nicolas De La Fuente Lopez
 10. Matias Camayo
+
+
+**Superusuario Django**
+**User: ispc**
+**Clave: Proyecto2024**
