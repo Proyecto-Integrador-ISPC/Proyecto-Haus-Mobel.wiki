@@ -21,6 +21,6 @@
 10. Matias Camayo
 
 
-**Superusuario Django**
-- User: ispc
+## Superusuario Django
+- Usuario: ispc
 - Clave: Proyecto2024
