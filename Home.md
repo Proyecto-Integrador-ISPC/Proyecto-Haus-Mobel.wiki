@@ -24,3 +24,7 @@
 ## Superusuario Django
 - Usuario: ispc
 - Clave: Proyecto2024
+
+## Usuario Dashboard Frontend
+- Usuario: usuario
+- Clave: password
