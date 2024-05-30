@@ -28,3 +28,10 @@
 - Participantes: Todos
 - Objetivo: Controlar los avances de las tareas designadas
 - Desarrollo: En la reunión de Sprint Review, se llevó a cabo una revisión exhaustiva de las tareas asignadas durante el sprint, con el objetivo de evaluar el progreso del equipo y el cumplimiento de los objetivos establecidos. Se discutieron y resolvieron las dudas surgidas durante el desarrollo, así como los problemas encontrados, con el fin de mejorar la eficiencia y efectividad del trabajo realizado. Esta sesión proporcionó una oportunidad clave para la retroalimentación y la mejora continua del proceso de desarrollo del proyecto.
+
+6. Reunión de Planificación del Sprint 2 (Sprint Planning Meeting)
+- Fecha: 30/05/2024
+- Participantes: Todos
+- Objetivo: Designación de tareas 
+- Desarrollo: En esta reunión, el equipo Scrum colabora para definir las tareas que se trabajarán durante el Sprint 1 y establecer el objetivo del Sprint. Durante esta sesión, se seleccionan las historias de usuario del Product Backlog para el Sprint y se desglosan en tareas más pequeñas que el equipo puede completar dentro del período del Sprint.
+
