@@ -1,4 +1,4 @@
-1. Reunión de Planificación (Scrum Planning)
+1. Reunión de Planificación del Sprint 0 (Sprint Planning Meeting)
 - Fecha: 22/04/2024
 - Participantes: Todos
 - Objetivo: Presentación del grupo y designación de tareas 
@@ -17,7 +17,7 @@
 - Desarrollo: Orden de prioridad de las historias de usuario, Revisión del Documento IEEE830, Orientación en Github para la finalización de las tareas.
 - Plan de Mejora para la Siguiente Iteración: Establecer dia y horario fijo para las ceremonias para una mejor organización, dado que va a ser necesarias para todo el semestre.
 
-4. Reunión de Planificación del Sprint (Sprint Planning Meeting)
+4. Reunión de Planificación del Sprint 1 (Sprint Planning Meeting)
 - Fecha: 02/05/2024
 - Participantes: Todos
 - Objetivo: Designación de tareas 
@@ -33,5 +33,5 @@
 - Fecha: 30/05/2024
 - Participantes: Todos
 - Objetivo: Designación de tareas 
-- Desarrollo: En esta reunión, el equipo Scrum colabora para definir las tareas que se trabajarán durante el Sprint 1 y establecer el objetivo del Sprint. Durante esta sesión, se seleccionan las historias de usuario del Product Backlog para el Sprint y se desglosan en tareas más pequeñas que el equipo puede completar dentro del período del Sprint.
+- Desarrollo: En esta reunión, el equipo Scrum se reúne para definir las tareas que se abordarán durante el Sprint 2 y establecer el objetivo del Sprint. Durante esta sesión, se seleccionan las historias de usuario del Product Backlog que se incluirán en el Sprint y se dividen en tareas más pequeñas que el equipo puede completar dentro del período del Sprint. Además, se aprovechó la reunión para abordar los puntos de mejora y corrección del Sprint 1, a pesar de que aún no se cuenta con la corrección.
 
